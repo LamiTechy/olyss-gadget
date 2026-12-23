@@ -1,26 +1,300 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ------------------------------------------------------------------ */
+/* Olyss Gadget design tokens                                         */
+/* ------------------------------------------------------------------ */
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  color-scheme: light;
+
+  /* Surfaces */
+  --surface: #f6f7f9;
+  --surface-raised: #ffffff;
+  --surface-sunken: #eceef2;
+  --surface-tint: #eef2ff;
+  --surface-inverse: #0b1220;
+
+  /* Ink (text) */
+  --ink: #0b1220;
+  --ink-2: #465063;
+  --ink-3: #6b7488;
+  --ink-inverse: #f8fafc;
+
+  /* Lines */
+  --line: #e3e6ec;
+  --line-strong: #cfd4de;
+
+  /* Accent — electric indigo blue */
+  --accent: #2b59ff;
+  --accent-strong: #1e46db;
+  --accent-soft: #e9eeff;
+  --accent-contrast: #ffffff;
+  --accent-glow: rgb(43 89 255 / 0.28);
+
+  /* Deal — hot orange (discounts, flash sales, stock warnings) */
+  --deal: #ff5a1f;
+  --deal-text: #b83a08;
+  --deal-soft: #fff1e9;
+
+  /* Status */
+  --success: #0f8a4f;
+  --success-soft: #e6f6ee;
+  --warning: #b45309;
+  --warning-soft: #fef4e6;
+  --danger: #d02b2b;
+  --danger-soft: #fdecec;
+
+  /* Spec-style chip backgrounds */
+  --chip: #f1f3f7;
+  --chip-strong: #e6e9ef;
+
+  /* Shadows */
+  --shadow-card: 0 1px 2px rgb(11 18 32 / 0.05), 0 8px 24px -16px rgb(11 18 32 / 0.18);
+  --shadow-lift: 0 2px 4px rgb(11 18 32 / 0.06), 0 18px 40px -20px rgb(11 18 32 / 0.3);
+  --shadow-sheet: 0 -8px 40px -12px rgb(11 18 32 / 0.3);
+}
+
+.dark {
+  color-scheme: dark;
+
+  --surface: #070b14;
+  --surface-raised: #0f1626;
+  --surface-sunken: #0a101c;
+  --surface-tint: #111c36;
+  --surface-inverse: #f8fafc;
+
+  --ink: #f2f5fa;
+  --ink-2: #a8b2c6;
+  --ink-3: #7e8899;
+  --ink-inverse: #0b1220;
+
+  --line: #1d2637;
+  --line-strong: #2c3852;
+
+  --accent: #5b82ff;
+  --accent-strong: #7a9bff;
+  --accent-soft: #141f3f;
+  --accent-contrast: #06101f;
+  --accent-glow: rgb(91 130 255 / 0.32);
+
+  --deal: #ff7a45;
+  --deal-text: #ffa07a;
+  --deal-soft: #2a1610;
+
+  --success: #3ecf8e;
+  --success-soft: #0c2419;
+  --warning: #f0b429;
+  --warning-soft: #2a2110;
+  --danger: #ff6b6b;
+  --danger-soft: #2b1313;
+
+  --chip: #161e2f;
+  --chip-strong: #1e2840;
+
+  --shadow-card: 0 1px 2px rgb(0 0 0 / 0.4), 0 10px 28px -18px rgb(0 0 0 / 0.9);
+  --shadow-lift: 0 2px 6px rgb(0 0 0 / 0.45), 0 22px 48px -22px rgb(0 0 0 / 0.95);
+  --shadow-sheet: 0 -8px 40px -12px rgb(0 0 0 / 0.7);
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  /* Semantic surfaces */
+  --color-surface: var(--surface);
+  --color-raised: var(--surface-raised);
+  --color-sunken: var(--surface-sunken);
+  --color-tint: var(--surface-tint);
+  --color-inverse: var(--surface-inverse);
+
+  /* Text */
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-ink-3: var(--ink-3);
+  --color-ink-inverse: var(--ink-inverse);
+
+  /* Lines */
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+
+  /* Accent */
+  --color-accent: var(--accent);
+  --color-accent-strong: var(--accent-strong);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-contrast: var(--accent-contrast);
+
+  /* Deal */
+  --color-deal: var(--deal);
+  --color-deal-text: var(--deal-text);
+  --color-deal-soft: var(--deal-soft);
+
+  /* Status */
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-warning: var(--warning);
+  --color-warning-soft: var(--warning-soft);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+
+  /* Chips */
+  --color-chip: var(--chip);
+  --color-chip-strong: var(--chip-strong);
+
+  /* Typography */
+  --font-display: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+
+  /* Radii — medium corner radii 12–20px */
+  --radius-xs: 8px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+  --radius-xl: 22px;
+  --radius-2xl: 28px;
+
+  /* Shadows */
+  --shadow-card: var(--shadow-card);
+  --shadow-lift: var(--shadow-lift);
+  --shadow-sheet: var(--shadow-sheet);
+
+  /* Motion */
+  --ease-spring: cubic-bezier(0.32, 0.72, 0.24, 1);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@theme {
+  --animate-fade-in: fade-in 0.24s var(--ease-spring) both;
+  --animate-rise: rise 0.32s var(--ease-spring) both;
+  --animate-shimmer: shimmer 1.6s linear infinite;
+  --animate-pulse-soft: pulse-soft 1.8s ease-in-out infinite;
+
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  @keyframes shimmer {
+    from {
+      background-position: 200% 0;
+    }
+    to {
+      background-position: -200% 0;
+    }
+  }
+
+  @keyframes pulse-soft {
+    0%,
+    100% {
+      opacity: 1;
+    }
+    50% {
+      opacity: 0.55;
+    }
   }
 }
 
+/* ------------------------------------------------------------------ */
+/* Base                                                               */
+/* ------------------------------------------------------------------ */
+
+html {
+  -webkit-tap-highlight-color: transparent;
+}
+
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--surface);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-feature-settings: "cv11", "ss01";
+  text-rendering: optimizeLegibility;
+  overscroll-behavior-y: none;
+}
+
+/* Tabular numerals for prices and specs */
+.tnum {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+/* No-scrollbar horizontal rails (carousels) */
+.rail {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.rail::-webkit-scrollbar {
+  display: none;
+}
+
+/* Safe-area helpers for the native-feel shell */
+.pb-safe {
+  padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 0.5rem);
+}
+.pb-tabbar {
+  padding-bottom: calc(
+    env(safe-area-inset-bottom, 0px) + 4.75rem
+  );
+}
+.pt-safe {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+/* Skeleton loader */
+.skeleton {
+  background: linear-gradient(
+    90deg,
+    var(--chip) 25%,
+    var(--chip-strong) 37%,
+    var(--chip) 63%
+  );
+  background-size: 400% 100%;
+  animation: shimmer 1.6s linear infinite;
+}
+
+/* Subtle radial glow behind hero products */
+.glow-accent {
+  background: radial-gradient(
+    60% 70% at 50% 30%,
+    var(--accent-glow) 0%,
+    transparent 70%
+  );
+}
+
+/* Focus ring — WCAG AA visible focus */
+:where(a, button, input, select, textarea, [tabindex]):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--accent-contrast);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }

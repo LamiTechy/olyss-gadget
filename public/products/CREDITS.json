@@ -1,0 +1,686 @@
+[
+  {
+    "slug": "apple-airpods-pro-2-usb-c",
+    "slot": 1,
+    "file": "apple-airpods-pro-2-usb-c-1.jpg",
+    "title": "Airpods Pro 2 in dunkelblau.jpg",
+    "author": "Burkhard Mücke",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/Airpods_Pro_2_in_dunkelblau.jpg"
+  },
+  {
+    "slug": "apple-airpods-pro-2-usb-c",
+    "slot": 2,
+    "file": "apple-airpods-pro-2-usb-c-2.jpg",
+    "title": "2025-10-24 AirPods Pro 2 dunkelblau.jpg",
+    "author": "Burkhard Mücke",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/2025-10-24_AirPods_Pro_2_dunkelblau.jpg"
+  },
+  {
+    "slug": "apple-airpods-pro-2-usb-c",
+    "slot": 3,
+    "file": "apple-airpods-pro-2-usb-c-3.jpg",
+    "title": "AirPods 4 and AirPods Pro 2.jpg",
+    "author": "茅野ふたば",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/AirPods_4_and_AirPods_Pro_2.jpg"
+  },
+  {
+    "slug": "apple-ipad-10th-gen",
+    "slot": 1,
+    "file": "apple-ipad-10th-gen-1.jpg",
+    "title": "IPad 10th Generation 2024.jpg",
+    "author": "Captainmorlypogi1959",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/IPad_10th_Generation_2024.jpg"
+  },
+  {
+    "slug": "apple-ipad-10th-gen",
+    "slot": 2,
+    "file": "apple-ipad-10th-gen-2.jpg",
+    "title": "About iPad (10th generation).jpg",
+    "author": "メイド理世",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/About_iPad_(10th_generation).jpg"
+  },
+  {
+    "slug": "apple-ipad-10th-gen",
+    "slot": 3,
+    "file": "apple-ipad-10th-gen-3.jpg",
+    "title": "IPad 10.png",
+    "author": "Riski394",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/IPad_10.png"
+  },
+  {
+    "slug": "apple-ipad-air-11-m2",
+    "slot": 1,
+    "file": "apple-ipad-air-11-m2-1.jpg",
+    "title": "IPad Air 11-inch (M2) front side (20250525 154539).jpg",
+    "author": "茅野ふたば",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/IPad_Air_11-inch_(M2)_front_side_(20250525_154539).jpg"
+  },
+  {
+    "slug": "apple-ipad-air-11-m2",
+    "slot": 2,
+    "file": "apple-ipad-air-11-m2-2.jpg",
+    "title": "About iPad Air 11-inch (M2).jpg",
+    "author": "メイド理世",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/About_iPad_Air_11-inch_(M2).jpg"
+  },
+  {
+    "slug": "apple-ipad-air-11-m2",
+    "slot": 3,
+    "file": "apple-ipad-air-11-m2-3.jpg",
+    "title": "IPad Air 11-inch (M2) camera lens (20250525 154610).jpg",
+    "author": "茅野ふたば",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/IPad_Air_11-inch_(M2)_camera_lens_(20250525_154610).jpg"
+  },
+  {
+    "slug": "apple-ipad-mini-6-64gb-uk-used",
+    "slot": 1,
+    "file": "apple-ipad-mini-6-64gb-uk-used-1.jpg",
+    "title": "IPad Mini 6 front side (20250525 154638).jpg",
+    "author": "茅野ふたば",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/IPad_Mini_6_front_side_(20250525_154638).jpg"
+  },
+  {
+    "slug": "apple-ipad-mini-6-64gb-uk-used",
+    "slot": 2,
+    "file": "apple-ipad-mini-6-64gb-uk-used-2.jpg",
+    "title": "IPad Mini 6 camera lens (20250525 154316).jpg",
+    "author": "茅野ふたば",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/IPad_Mini_6_camera_lens_(20250525_154316).jpg"
+  },
+  {
+    "slug": "apple-ipad-mini-6-64gb-uk-used",
+    "slot": 3,
+    "file": "apple-ipad-mini-6-64gb-uk-used-3.jpg",
+    "title": "IPad Mini 6 - 1.jpg",
+    "author": "Kyu3a",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/IPad_Mini_6_-_1.jpg"
+  },
+  {
+    "slug": "apple-ipad-pro-11-m4",
+    "slot": 1,
+    "file": "apple-ipad-pro-11-m4-1.jpg",
+    "title": "IPad Pro 11 mockup.png",
+    "author": "Jem Riggs",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/IPad_Pro_11_mockup.png"
+  },
+  {
+    "slug": "apple-ipad-pro-11-m4",
+    "slot": 2,
+    "file": "apple-ipad-pro-11-m4-2.jpg",
+    "title": "IPad Pro Mockup.png",
+    "author": "Moonsprite",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/IPad_Pro_Mockup.png"
+  },
+  {
+    "slug": "apple-ipad-pro-11-m4",
+    "slot": 3,
+    "file": "apple-ipad-pro-11-m4-3.jpg",
+    "title": "Wikipedia on iPad Pro.jpg",
+    "author": "彭家杰",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/Wikipedia_on_iPad_Pro.jpg"
+  },
+  {
+    "slug": "apple-iphone-12-128gb-refurbished",
+    "slot": 1,
+    "file": "apple-iphone-12-128gb-refurbished-1.jpg",
+    "title": "Apple iPhone 12 Pro - Cameras (50535314721).jpg",
+    "author": "ajay_suresh",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/Apple_iPhone_12_Pro_-_Cameras_(50535314721).jpg"
+  },
+  {
+    "slug": "apple-iphone-12-128gb-refurbished",
+    "slot": 2,
+    "file": "apple-iphone-12-128gb-refurbished-2.jpg",
+    "title": "HK 香港 CWB Apple Store shop interior Jan 2017 Apple iPhone testing 12.jpg",
+    "author": "TungLawWanG",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/HK_%E9%A6%99%E6%B8%AF_CWB_Apple_Store_shop_interior_Jan_2017_Apple_iPhone_testing_12.jpg"
+  },
+  {
+    "slug": "apple-iphone-12-128gb-refurbished",
+    "slot": 3,
+    "file": "apple-iphone-12-128gb-refurbished-3.jpg",
+    "title": "Apple iPad 11 gen. & Apple iPhone 16 (still in a box) (2025-12-02).jpg",
+    "author": "Olgierd Rudak",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/Apple_iPad_11_gen._%26_Apple_iPhone_16_(still_in_a_box)_(2025-12-02).jpg"
+  },
+  {
+    "slug": "apple-iphone-13-128gb-uk-used",
+    "slot": 1,
+    "file": "apple-iphone-13-128gb-uk-used-1.jpg",
+    "title": "IPhone 13 for Tora (52641558635).jpg",
+    "author": "Tatsuo Yamashita from Tokyo, Japan",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/IPhone_13_for_Tora_(52641558635).jpg"
+  },
+  {
+    "slug": "apple-iphone-13-128gb-uk-used",
+    "slot": 2,
+    "file": "apple-iphone-13-128gb-uk-used-2.jpg",
+    "title": "IPhone 13 iPhone 4s backside 01.jpg",
+    "author": "CGBR",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/IPhone_13_iPhone_4s_backside_01.jpg"
+  },
+  {
+    "slug": "apple-iphone-13-128gb-uk-used",
+    "slot": 3,
+    "file": "apple-iphone-13-128gb-uk-used-3.jpg",
+    "title": "HK Kwun Tong Apm Apple Store 13 Pro December 2021 IPhone 33.jpg",
+    "author": "Diipmok Lauk",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/HK_Kwun_Tong_Apm_Apple_Store_13_Pro_December_2021_IPhone_33.jpg"
+  },
+  {
+    "slug": "apple-iphone-14-128gb-open-box",
+    "slot": 1,
+    "file": "apple-iphone-14-128gb-open-box-1.jpg",
+    "title": "IPhone 14 Pro.jpg",
+    "author": "iGeeksBlog",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/IPhone_14_Pro.jpg"
+  },
+  {
+    "slug": "apple-iphone-14-128gb-open-box",
+    "slot": 2,
+    "file": "apple-iphone-14-128gb-open-box-2.jpg",
+    "title": "IPhone 14 Pro Deep Purple.jpg",
+    "author": "iGeeksBlog",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/IPhone_14_Pro_Deep_Purple.jpg"
+  },
+  {
+    "slug": "apple-iphone-14-128gb-open-box",
+    "slot": 3,
+    "file": "apple-iphone-14-128gb-open-box-3.jpg",
+    "title": "IPhone 14 Pro - 3.jpg",
+    "author": "KKPCW（Kyu3）",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/IPhone_14_Pro_-_3.jpg"
+  },
+  {
+    "slug": "apple-iphone-14-pro-256gb-uk-used",
+    "slot": 1,
+    "file": "apple-iphone-14-pro-256gb-uk-used-1.jpg",
+    "title": "Back of iPhone 8 and iPhone 14 Pro (52818642919).jpg",
+    "author": "Alan Levine",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/Back_of_iPhone_8_and_iPhone_14_Pro_(52818642919).jpg"
+  },
+  {
+    "slug": "apple-iphone-14-pro-256gb-uk-used",
+    "slot": 2,
+    "file": "apple-iphone-14-pro-256gb-uk-used-2.jpg",
+    "title": "Back of the iPhone 14 Pro Max.jpg",
+    "author": "Hajoon0102",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/Back_of_the_iPhone_14_Pro_Max.jpg"
+  },
+  {
+    "slug": "apple-iphone-14-pro-256gb-uk-used",
+    "slot": 3,
+    "file": "apple-iphone-14-pro-256gb-uk-used-3.jpg",
+    "title": "IPhone 14 Pro - black (2).jpg",
+    "author": "Ssu",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/IPhone_14_Pro_-_black_(2).jpg"
+  },
+  {
+    "slug": "apple-iphone-15",
+    "slot": 1,
+    "file": "apple-iphone-15-1.jpg",
+    "title": "IPhone 15 Plus.jpeg",
+    "author": "Ka Kit Pang",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/IPhone_15_Plus.jpeg"
+  },
+  {
+    "slug": "apple-iphone-15",
+    "slot": 2,
+    "file": "apple-iphone-15-2.jpg",
+    "title": "IPhone 15.jpeg",
+    "author": "Ka Kit Pang",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/IPhone_15.jpeg"
+  },
+  {
+    "slug": "apple-iphone-15",
+    "slot": 3,
+    "file": "apple-iphone-15-3.jpg",
+    "title": "IPhone Series.jpg",
+    "author": "Ka Kit Pang",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/IPhone_Series.jpg"
+  },
+  {
+    "slug": "apple-iphone-15-pro-max",
+    "slot": 1,
+    "file": "apple-iphone-15-pro-max-1.jpg",
+    "title": "IPhone 15 Pro Max.jpeg",
+    "author": "Ka Kit Pang",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/IPhone_15_Pro_Max.jpeg"
+  },
+  {
+    "slug": "apple-iphone-15-pro-max",
+    "slot": 2,
+    "file": "apple-iphone-15-pro-max-2.jpg",
+    "title": "IPhone 15 Pro.jpeg",
+    "author": "Ka Kit Pang",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/IPhone_15_Pro.jpeg"
+  },
+  {
+    "slug": "apple-iphone-15-pro-max",
+    "slot": 3,
+    "file": "apple-iphone-15-pro-max-3.jpg",
+    "title": "USB-C port of iPhone 15 Pro - 2.jpg",
+    "author": "Kyu3",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/USB-C_port_of_iPhone_15_Pro_-_2.jpg"
+  },
+  {
+    "slug": "apple-iphone-se-2022-64gb-uk-used",
+    "slot": 1,
+    "file": "apple-iphone-se-2022-64gb-uk-used-1.jpg",
+    "title": "Apple iPhone SE 2nd Generation 2020, Samsung Galaxy A04s 2022 and Samsung Galaxy A56 5G 2025.jpg",
+    "author": "Captainmorlypogi1959",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/Apple_iPhone_SE_2nd_Generation_2020%2C_Samsung_Galaxy_A04s_2022_and_Samsung_Galaxy_A56_5G_2025.jpg"
+  },
+  {
+    "slug": "apple-watch-series-10-46mm",
+    "slot": 1,
+    "file": "apple-watch-series-10-46mm-1.jpg",
+    "title": "Apple Watch Series 10.jpg",
+    "author": "KK IN HK",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/Apple_Watch_Series_10.jpg"
+  },
+  {
+    "slug": "apple-watch-series-10-46mm",
+    "slot": 2,
+    "file": "apple-watch-series-10-46mm-2.jpg",
+    "title": "Apple Watch Series 10.jpeg",
+    "author": "KK IN HK",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/Apple_Watch_Series_10.jpeg"
+  },
+  {
+    "slug": "apple-watch-series-10-46mm",
+    "slot": 3,
+    "file": "apple-watch-series-10-46mm-3.jpg",
+    "title": "Apple Watch Series 4 40mm space gray Aluminum.jpg",
+    "author": "— aconcagua ( talk )",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/Apple_Watch_Series_4_40mm_space_gray_Aluminum.jpg"
+  },
+  {
+    "slug": "garmin-venu-3",
+    "slot": 1,
+    "file": "garmin-venu-3-1.jpg",
+    "title": "Garmin Venu 3 (a).JPG",
+    "author": "C.Stadler/Bwag",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/Garmin_Venu_3_(a).JPG"
+  },
+  {
+    "slug": "garmin-venu-3",
+    "slot": 2,
+    "file": "garmin-venu-3-2.jpg",
+    "title": "Garmin Venu 3 (b).JPG",
+    "author": "C.Stadler/Bwag",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/Garmin_Venu_3_(b).JPG"
+  },
+  {
+    "slug": "google-pixel-7a-128gb-uk-used",
+    "slot": 1,
+    "file": "google-pixel-7a-128gb-uk-used-1.jpg",
+    "title": "Google Pixel 7a with a cracked display.jpg",
+    "author": "Eavesdropper6735",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/Google_Pixel_7a_with_a_cracked_display.jpg"
+  },
+  {
+    "slug": "google-pixel-7a-128gb-uk-used",
+    "slot": 2,
+    "file": "google-pixel-7a-128gb-uk-used-2.jpg",
+    "title": "Google Pixel 7A.jpg",
+    "author": "Tatsuo Yamashita",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/Google_Pixel_7A.jpg"
+  },
+  {
+    "slug": "google-pixel-7a-128gb-uk-used",
+    "slot": 3,
+    "file": "google-pixel-7a-128gb-uk-used-3.jpg",
+    "title": "Google Pixel 7a, shown in Shibuya Stream.jpg",
+    "author": "Syced",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/Google_Pixel_7a%2C_shown_in_Shibuya_Stream.jpg"
+  },
+  {
+    "slug": "google-pixel-8-pro",
+    "slot": 1,
+    "file": "google-pixel-8-pro-1.jpg",
+    "title": "Google Pixel 8 Pro and Google Pixel 7 Pro.jpg",
+    "author": "SimonWaldherr",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/Google_Pixel_8_Pro_and_Google_Pixel_7_Pro.jpg"
+  },
+  {
+    "slug": "google-pixel-8-pro",
+    "slot": 2,
+    "file": "google-pixel-8-pro-2.jpg",
+    "title": "Google Pixel 8 Pro.jpg",
+    "author": "SimonWaldherr",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/Google_Pixel_8_Pro.jpg"
+  },
+  {
+    "slug": "google-pixel-8-pro",
+    "slot": 3,
+    "file": "google-pixel-8-pro-3.jpg",
+    "title": "Google Pixel 8 Pro and Samsung Galaxy S24 Ultra.jpg",
+    "author": "SimonWaldherr",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/Google_Pixel_8_Pro_and_Samsung_Galaxy_S24_Ultra.jpg"
+  },
+  {
+    "slug": "huawei-nova-12",
+    "slot": 1,
+    "file": "huawei-nova-12-1.jpg",
+    "title": "Huawei Store, Guangdong, Dongguan (March 21, 2025) (28).jpg",
+    "author": "茅野ふたば",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/Huawei_Store%2C_Guangdong%2C_Dongguan_(March_21%2C_2025)_(28).jpg"
+  },
+  {
+    "slug": "huawei-nova-12",
+    "slot": 2,
+    "file": "huawei-nova-12-2.jpg",
+    "title": "GD 廣東 Guangdong 廣州 Guangzhou 花城大道 HuaCheng Avenue GT Land 春廣場 Spring Plaza mall shop Huawei Store 華為 smartphones September 2024 R12S 22.jpg",
+    "author": "Ghaud Lnegauk",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/GD_%E5%BB%A3%E6%9D%B1_Guangdong_%E5%BB%A3%E5%B7%9E_Guangzhou_%E8%8A%B1%E5%9F%8E%E5%A4%A7%E9%81%93_HuaCheng_Avenue_GT_Land_%E6%98%A5%E5%BB%A3%E5%A0%B4_Spring_Plaza_mall_shop_Huawei_Store_%E8%8F%AF%E7%82%BA_smartphones_September_2024_R12S_22.jpg"
+  },
+  {
+    "slug": "huawei-nova-12",
+    "slot": 3,
+    "file": "huawei-nova-12-3.jpg",
+    "title": "GD 廣東 Guangdong 廣州 Guangzhou 花城大道 HuaCheng Avenue GT Land 春廣場 Spring Plaza mall shop Huawei Store 華為 smartphones September 2024 R12S 20.jpg",
+    "author": "Ghaud Lnegauk",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/GD_%E5%BB%A3%E6%9D%B1_Guangdong_%E5%BB%A3%E5%B7%9E_Guangzhou_%E8%8A%B1%E5%9F%8E%E5%A4%A7%E9%81%93_HuaCheng_Avenue_GT_Land_%E6%98%A5%E5%BB%A3%E5%A0%B4_Spring_Plaza_mall_shop_Huawei_Store_%E8%8F%AF%E7%82%BA_smartphones_September_2024_R12S_20.jpg"
+  },
+  {
+    "slug": "nokia-105-2023",
+    "slot": 1,
+    "file": "nokia-105-2023-1.jpg",
+    "title": "Nokia 105 2023 real unit.jpg",
+    "author": "Hajabs",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/Nokia_105_2023_real_unit.jpg"
+  },
+  {
+    "slug": "nokia-105-2023",
+    "slot": 2,
+    "file": "nokia-105-2023-2.jpg",
+    "title": "Menu Display on a Nokia 105 2023 2G, TA-1557.jpg",
+    "author": "Hajabs",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/Menu_Display_on_a_Nokia_105_2023_2G%2C_TA-1557.jpg"
+  },
+  {
+    "slug": "realme-12-pro-plus",
+    "slot": 1,
+    "file": "realme-12-pro-plus-1.jpg",
+    "title": "Realme Pad (12-22-2022).jpg",
+    "author": "PaulGorduiz106",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/Realme_Pad_(12-22-2022).jpg"
+  },
+  {
+    "slug": "realme-12-pro-plus",
+    "slot": 2,
+    "file": "realme-12-pro-plus-2.jpg",
+    "title": "Realme Service Center at The North Atrium (2026-09-12).jpg",
+    "author": "Wide Awake!",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/Realme_Service_Center_at_The_North_Atrium_(2026-09-12).jpg"
+  },
+  {
+    "slug": "realme-12-pro-plus",
+    "slot": 3,
+    "file": "realme-12-pro-plus-3.jpg",
+    "title": "Realme flagship store at SM Seaside City (2024-12-14).jpg",
+    "author": "Wide Awake!",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/Realme_flagship_store_at_SM_Seaside_City_(2024-12-14).jpg"
+  },
+  {
+    "slug": "samsung-galaxy-a15",
+    "slot": 1,
+    "file": "samsung-galaxy-a15-1.jpg",
+    "title": "Samsung Galaxy A40 und Samsung Galaxy A15 20240529 HOF7492 RAW-Export cens.png",
+    "author": "PantheraLeo1359531",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/Samsung_Galaxy_A40_und_Samsung_Galaxy_A15_20240529_HOF7492_RAW-Export_cens.png"
+  },
+  {
+    "slug": "samsung-galaxy-a15",
+    "slot": 2,
+    "file": "samsung-galaxy-a15-2.jpg",
+    "title": "Samsung Galaxy A15 20240529 HOF7502 RAW-Export cens.png",
+    "author": "PantheraLeo1359531",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/Samsung_Galaxy_A15_20240529_HOF7502_RAW-Export_cens.png"
+  },
+  {
+    "slug": "samsung-galaxy-a15",
+    "slot": 3,
+    "file": "samsung-galaxy-a15-3.jpg",
+    "title": "Samsung Galaxy A40 und Samsung Galaxy A15 20240529 HOF7490 RAW-Export cens.png",
+    "author": "PantheraLeo1359531",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/Samsung_Galaxy_A40_und_Samsung_Galaxy_A15_20240529_HOF7490_RAW-Export_cens.png"
+  },
+  {
+    "slug": "samsung-galaxy-a55",
+    "slot": 1,
+    "file": "samsung-galaxy-a55-1.jpg",
+    "title": "Samsung Galaxy A55 5G 2024 (2).jpg",
+    "author": "Captainmorlypogi1959",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/Samsung_Galaxy_A55_5G_2024_(2).jpg"
+  },
+  {
+    "slug": "samsung-galaxy-a55",
+    "slot": 2,
+    "file": "samsung-galaxy-a55-2.jpg",
+    "title": "Samsung Galaxy A55 5G 2024.jpg",
+    "author": "Captainmorlypogi1959",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/Samsung_Galaxy_A55_5G_2024.jpg"
+  },
+  {
+    "slug": "samsung-galaxy-a55",
+    "slot": 3,
+    "file": "samsung-galaxy-a55-3.jpg",
+    "title": "Samsung Galaxy A55 5G 2024 (1).jpg",
+    "author": "Captainmorlypogi1959",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/Samsung_Galaxy_A55_5G_2024_(1).jpg"
+  },
+  {
+    "slug": "samsung-galaxy-buds3-pro",
+    "slot": 1,
+    "file": "samsung-galaxy-buds3-pro-1.jpg",
+    "title": "Samsung Galaxy Z Flip 6 and Buds3.jpg",
+    "author": "ScribblingGeek",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/Samsung_Galaxy_Z_Flip_6_and_Buds3.jpg"
+  },
+  {
+    "slug": "samsung-galaxy-s23-256gb-uk-used",
+    "slot": 1,
+    "file": "samsung-galaxy-s23-256gb-uk-used-1.jpg",
+    "title": "Samsung Galaxy S23 Ultra, 512 GB, Lavender 20230416 HOF00358 RAW-Export.png",
+    "author": "PantheraLeo1359531",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/Samsung_Galaxy_S23_Ultra%2C_512_GB%2C_Lavender_20230416_HOF00358_RAW-Export.png"
+  },
+  {
+    "slug": "samsung-galaxy-s23-256gb-uk-used",
+    "slot": 2,
+    "file": "samsung-galaxy-s23-256gb-uk-used-2.jpg",
+    "title": "Samsung Galaxy S23 Ultra, 512 GB, Lavender mit S-Pen 20230416 HOF00335 RAW-Export cens.png",
+    "author": "PantheraLeo1359531",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/Samsung_Galaxy_S23_Ultra%2C_512_GB%2C_Lavender_mit_S-Pen_20230416_HOF00335_RAW-Export_cens.png"
+  },
+  {
+    "slug": "samsung-galaxy-s23-256gb-uk-used",
+    "slot": 3,
+    "file": "samsung-galaxy-s23-256gb-uk-used-3.jpg",
+    "title": "Samsung Galaxy S23 Series.jpg",
+    "author": "Wikiwater2020",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/Samsung_Galaxy_S23_Series.jpg"
+  },
+  {
+    "slug": "samsung-galaxy-s24-ultra",
+    "slot": 1,
+    "file": "samsung-galaxy-s24-ultra-1.jpg",
+    "title": "Samsung Galaxy S24 Ultra 02.jpg",
+    "author": "Vis M",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/Samsung_Galaxy_S24_Ultra_02.jpg"
+  },
+  {
+    "slug": "samsung-galaxy-s24-ultra",
+    "slot": 2,
+    "file": "samsung-galaxy-s24-ultra-2.jpg",
+    "title": "Samsung Galaxy S24 Ultra 03.jpg",
+    "author": "Vis M",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/Samsung_Galaxy_S24_Ultra_03.jpg"
+  },
+  {
+    "slug": "samsung-galaxy-s24-ultra",
+    "slot": 3,
+    "file": "samsung-galaxy-s24-ultra-3.jpg",
+    "title": "Samsung Galaxy S24 Ultra.jpg",
+    "author": "Vis M",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/Samsung_Galaxy_S24_Ultra.jpg"
+  },
+  {
+    "slug": "samsung-galaxy-tab-a9",
+    "slot": 1,
+    "file": "samsung-galaxy-tab-a9-1.jpg",
+    "title": "Samsung Galaxy Tab A9+ tablet.jpg",
+    "author": "JGBlue1509",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/Samsung_Galaxy_Tab_A9%2B_tablet.jpg"
+  },
+  {
+    "slug": "samsung-galaxy-tab-a9",
+    "slot": 2,
+    "file": "samsung-galaxy-tab-a9-2.jpg",
+    "title": "20251110 181425 Samsung Galaxy Tab A9 Front.jpg",
+    "author": "Saimmx",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/20251110_181425_Samsung_Galaxy_Tab_A9_Front.jpg"
+  },
+  {
+    "slug": "samsung-galaxy-tab-a9",
+    "slot": 3,
+    "file": "samsung-galaxy-tab-a9-3.jpg",
+    "title": "20251110 181454 - Samsung Galaxy Tab A9 Back.jpg",
+    "author": "Saimmx",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/20251110_181454_-_Samsung_Galaxy_Tab_A9_Back.jpg"
+  },
+  {
+    "slug": "samsung-galaxy-tab-s9-fe",
+    "slot": 1,
+    "file": "samsung-galaxy-tab-s9-fe-1.jpg",
+    "title": "SAMSUNG Galaxy Tab S9, SAMSUNG W24, (FROM SAMSUNG Galaxy Z Fold 5), SAMSUNG W24 FLIP (FROM SAMSUNG Galaxy Z Flip 5) & SAMSUNG Galaxy Watch 6 Classic.jpg",
+    "author": "Dinkun Chen",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/SAMSUNG_Galaxy_Tab_S9%2C_SAMSUNG_W24%2C_(FROM_SAMSUNG_Galaxy_Z_Fold_5)%2C_SAMSUNG_W24_FLIP_(FROM_SAMSUNG_Galaxy_Z_Flip_5)_%26_SAMSUNG_Galaxy_Watch_6_Classic.jpg"
+  },
+  {
+    "slug": "samsung-galaxy-tab-s9-fe",
+    "slot": 2,
+    "file": "samsung-galaxy-tab-s9-fe-2.jpg",
+    "title": "Samsung Galaxy Tab S9.png",
+    "author": "AnVuong1222004 (11)",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/Samsung_Galaxy_Tab_S9.png"
+  },
+  {
+    "slug": "tecno-spark-20",
+    "slot": 1,
+    "file": "tecno-spark-20-1.jpg",
+    "title": "Tecno Spark 20.jpg",
+    "author": "HOY16",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/Tecno_Spark_20.jpg"
+  },
+  {
+    "slug": "xiaomi-redmi-note-13-pro",
+    "slot": 1,
+    "file": "xiaomi-redmi-note-13-pro-1.jpg",
+    "title": "Xiaomi 13 back.jpg",
+    "author": "Maksdroider",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/Xiaomi_13_back.jpg"
+  },
+  {
+    "slug": "xiaomi-redmi-note-13-pro",
+    "slot": 2,
+    "file": "xiaomi-redmi-note-13-pro-2.jpg",
+    "title": "Xiaomi 13 Lite front.jpg",
+    "author": "Maksdroider",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/Xiaomi_13_Lite_front.jpg"
+  },
+  {
+    "slug": "xiaomi-redmi-note-13-pro",
+    "slot": 3,
+    "file": "xiaomi-redmi-note-13-pro-3.jpg",
+    "title": "Xiaomi 13 Lite back.jpg",
+    "author": "Maksdroider",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/Xiaomi_13_Lite_back.jpg"
+  },
+  {
+    "slug": "xiaomi-redmi-watch-5",
+    "slot": 1,
+    "file": "xiaomi-redmi-watch-5-1.jpg",
+    "title": "Xiaomi Redmi Note 5.png",
+    "author": "Riski394",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/Xiaomi_Redmi_Note_5.png"
+  }
+]
