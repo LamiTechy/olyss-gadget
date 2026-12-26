@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Search, Heart, ShoppingBag, User, MessageCircle } from "lucide-react";
 import { Wordmark } from "@/components/brand/logo";
+import { ThemeToggle } from "@/components/shell/theme-toggle";
 import { ClientOnly } from "@/lib/store/hydrated";
 import { useCart, cartCount } from "@/lib/store/cart";
 import { useUI } from "@/lib/store/ui";
@@ -63,6 +64,8 @@ export function TopBar() {
           >
             <Search className="h-5 w-5" aria-hidden />
           </button>
+
+          <ThemeToggle />
 
           <Link
             href="/wishlist"

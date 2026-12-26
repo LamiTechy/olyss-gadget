@@ -6,7 +6,7 @@ import { lookupOrder } from "@/lib/order-access";
 import { generatePaymentRef } from "@/lib/orders";
 import { initializePaystack, paystackConfigured } from "@/lib/paystack";
 import { clientKey, rateLimit, tooManyRequests } from "@/lib/rate-limit";
-import { site } from "@/lib/site";
+import { requestOrigin } from "@/lib/site";
 
 /**
  * Starts (or restarts) a Paystack payment for an existing unpaid order —
@@ -69,7 +69,7 @@ export async function POST(request: Request) {
     .set({ paymentRef: reference })
     .where(eq(orders.id, order.id));
 
-  const origin = site.origin.replace(/\/+$/, "");
+  const origin = requestOrigin(request);
 
   if (paystackConfigured) {
     const init = await initializePaystack({

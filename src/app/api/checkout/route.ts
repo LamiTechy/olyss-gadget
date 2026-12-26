@@ -9,7 +9,7 @@ import {
 } from "@/lib/orders";
 import { initializePaystack, paystackConfigured } from "@/lib/paystack";
 import { clientKey, firstIssue, rateLimit, tooManyRequests } from "@/lib/rate-limit";
-import { site } from "@/lib/site";
+import { requestOrigin } from "@/lib/site";
 
 /**
  * Places an order. Prices, stock and promo discounts are re-checked on the
@@ -57,7 +57,7 @@ export async function POST(request: Request) {
   }
 
   const order = created.order;
-  const origin = site.origin.replace(/\/+$/, "");
+  const origin = requestOrigin(request);
 
   if (order.paymentMethod === "paystack") {
     if (paystackConfigured) {

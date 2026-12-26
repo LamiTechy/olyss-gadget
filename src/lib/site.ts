@@ -93,3 +93,21 @@ export const deliveryZones = [
 ] as const;
 
 export const FREE_DELIVERY_THRESHOLD = 300_000;
+
+/**
+ * Origin of the incoming request (host + protocol), falling back to the
+ * configured site origin. Payment callbacks must use this instead of
+ * `site.origin` — otherwise a deployed store still sends Paystack back to
+ * whatever NEXT_PUBLIC_SITE_URL says (e.g. localhost from a dev machine).
+ */
+export function requestOrigin(request: Request): string {
+  const host = request.headers.get("host")?.trim();
+  if (!host) return site.origin.replace(/\/+$/, "");
+  const forwarded = request.headers.get("x-forwarded-proto")?.split(",")[0].trim();
+  const proto =
+    forwarded ||
+    (host.startsWith("localhost") || host.startsWith("127.")
+      ? "http"
+      : "https");
+  return `${proto}://${host}`.replace(/\/+$/, "");
+}
