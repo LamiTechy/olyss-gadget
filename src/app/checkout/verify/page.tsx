@@ -5,6 +5,7 @@ import { Suspense } from "react";
 import { io } from "next/cache";
 import { CheckCircle2, Clock, XCircle } from "lucide-react";
 import { Skeleton } from "@/components/ui/skeleton";
+import { AutoRefresh } from "@/components/order/auto-refresh";
 import {
   getOrderByPaymentRef,
   markOrderPaid,
@@ -156,10 +157,13 @@ function Result({
         </Link>
       </div>
       {tone === "pending" && (
-        <p className="mt-4 flex items-center justify-center gap-1.5 text-xs text-ink-3">
-          <CheckCircle2 className="h-3.5 w-3.5" aria-hidden />
-          Safe to close this page — confirmation is automatic.
-        </p>
+        <>
+          <AutoRefresh seconds={6} />
+          <p className="mt-2 flex items-center justify-center gap-1.5 text-xs text-ink-3">
+            <CheckCircle2 className="h-3.5 w-3.5" aria-hidden />
+            Safe to close this page — confirmation is automatic.
+          </p>
+        </>
       )}
     </div>
   );

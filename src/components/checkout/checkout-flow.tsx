@@ -190,6 +190,9 @@ export function CheckoutFlow({
         ok?: boolean;
         error?: string;
         redirectUrl?: string;
+        orderNumber?: string;
+        email?: string;
+        reference?: string;
       } | null;
 
       if (!res.ok || !data?.ok || !data.redirectUrl) {
@@ -198,7 +201,26 @@ export function CheckoutFlow({
         return;
       }
 
-      clear();
+      if (paymentMethod === "pay_on_delivery") {
+        // The order is confirmed immediately — safe to empty the cart.
+        clear();
+      } else {
+        // Online payment: keep the cart until Paystack confirms. Remember the
+        // order so we can settle it (and clear the cart) when you return.
+        try {
+          sessionStorage.setItem(
+            "olyss-pending-payment",
+            JSON.stringify({
+              orderNumber: data.orderNumber ?? "",
+              email: data.email ?? email.trim(),
+              reference: data.reference ?? "",
+              at: Date.now(),
+            })
+          );
+        } catch {
+          /* storage unavailable — cart simply stays until settled manually */
+        }
+      }
       if (data.redirectUrl.startsWith("http")) {
         window.location.href = data.redirectUrl;
       } else {

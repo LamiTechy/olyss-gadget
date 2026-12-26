@@ -66,7 +66,11 @@ export async function POST(request: Request) {
         amountNaira: order.total,
         reference: order.paymentRef!,
         callbackUrl: `${origin}/checkout/verify`,
-        metadata: { orderNumber: order.number, orderId: order.id },
+        metadata: {
+          orderNumber: order.number,
+          orderId: order.id,
+          cancel_action: `${origin}/checkout`,
+        },
       });
       if (!init) {
         // Release reserved stock so the customer can try again.
@@ -85,6 +89,7 @@ export async function POST(request: Request) {
         ok: true,
         orderNumber: order.number,
         email: order.email,
+        reference: order.paymentRef ?? null,
         redirectUrl: init.authorizationUrl,
         simulated: false,
       });
@@ -95,6 +100,7 @@ export async function POST(request: Request) {
       ok: true,
       orderNumber: order.number,
       email: order.email,
+      reference: order.paymentRef ?? null,
       redirectUrl: `/checkout/verify?reference=${encodeURIComponent(order.paymentRef ?? "")}&simulated=1`,
       simulated: true,
     });
@@ -105,6 +111,7 @@ export async function POST(request: Request) {
     ok: true,
     orderNumber: order.number,
     email: order.email,
+    reference: order.paymentRef ?? null,
     redirectUrl: `/order/${order.number}?email=${encodeURIComponent(order.email)}&placed=1`,
     simulated: false,
   });

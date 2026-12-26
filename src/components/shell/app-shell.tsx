@@ -5,6 +5,7 @@ import { TopBar } from "@/components/shell/top-bar";
 import { TabBar } from "@/components/shell/tab-bar";
 import { Footer } from "@/components/shell/footer";
 import { CartSheet } from "@/components/cart/cart-sheet";
+import { PendingPaymentBanner } from "@/components/shell/pending-payment-banner";
 import { CompareBar } from "@/components/compare/compare-bar";
 import { Toasts } from "@/components/ui/toasts";
 import { InstallPrompt } from "@/components/pwa/install-prompt";
@@ -32,6 +33,11 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         }
       >
         <TopBar />
+      </Suspense>
+
+      {/* usePathname() suspends while prerendering — same reason as above. */}
+      <Suspense fallback={null}>
+        <PendingPaymentBanner />
       </Suspense>
 
       <main id="main" className="flex-1">

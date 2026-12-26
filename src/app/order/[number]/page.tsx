@@ -15,6 +15,7 @@ import { Badge } from "@/components/ui/button";
 import { PrintButton } from "@/components/ui/print-button";
 import { Skeleton } from "@/components/ui/skeleton";
 import { OrderStatusSteps } from "@/components/order/order-status-steps";
+import { CartSettler } from "@/components/order/cart-settler";
 import { PayNowButton } from "@/components/order/pay-now-button";
 import { VerifyAccess } from "@/components/order/verify-access";
 import { lookupOrder, warrantyCardsFor } from "@/lib/order-access";
@@ -123,6 +124,7 @@ async function OrderView({
 
   return (
     <article className="space-y-5">
+      <CartSettler orderNumber={order.number} settled={placedPaid} />
       <header className="flex flex-wrap items-start justify-between gap-3">
         <div>
           <p className="text-xs font-bold uppercase tracking-wider text-ink-3">
@@ -166,9 +168,18 @@ async function OrderView({
               {order.paymentMethod === "pay_on_delivery"
                 ? "Have the exact amount ready when your rider arrives."
                 : "Your payment was received."}{" "}
-              Your receipt is on its way to {order.email}. Download your invoice and
-              warranty card below.
+              Your receipt is ready — download the invoice below or keep it in
+              your email.
             </p>
+            <div className="mt-3 flex flex-wrap gap-2">
+              <Link
+                href={`/order/${order.number}/invoice?${access}`}
+                className="inline-flex h-10 items-center gap-2 rounded-xl bg-success px-4 text-sm font-bold text-white transition hover:brightness-95"
+              >
+                <FileText className="h-4 w-4" aria-hidden />
+                View receipt
+              </Link>
+            </div>
           </div>
         </div>
       )}

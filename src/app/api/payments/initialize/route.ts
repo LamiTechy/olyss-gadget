@@ -77,7 +77,12 @@ export async function POST(request: Request) {
       amountNaira: order.total,
       reference,
       callbackUrl: `${origin}/checkout/verify`,
-      metadata: { orderNumber: order.number, orderId: order.id, retry: true },
+      metadata: {
+        orderNumber: order.number,
+        orderId: order.id,
+        retry: true,
+        cancel_action: `${origin}/order/${order.number}?email=${encodeURIComponent(order.email)}`,
+      },
     });
     if (!init) {
       return NextResponse.json(
